@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/flappy-vk/build/_deps/vma-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

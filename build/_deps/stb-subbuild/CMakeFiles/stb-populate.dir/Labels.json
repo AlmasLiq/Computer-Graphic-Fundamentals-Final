@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/stb-populate"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/611a754376a73b7130be7b1d1bb78c3b/stb-populate.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/b915cf874c86560110ee3005cbd2a1ba/stb-populate-complete.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/fe488c0c3e60e0d34dae420ba3a0dfe4/stb-populate-build.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/fe488c0c3e60e0d34dae420ba3a0dfe4/stb-populate-configure.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/fe488c0c3e60e0d34dae420ba3a0dfe4/stb-populate-download.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/fe488c0c3e60e0d34dae420ba3a0dfe4/stb-populate-install.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/fe488c0c3e60e0d34dae420ba3a0dfe4/stb-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/fe488c0c3e60e0d34dae420ba3a0dfe4/stb-populate-patch.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/fe488c0c3e60e0d34dae420ba3a0dfe4/stb-populate-test.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/stb-subbuild/CMakeFiles/fe488c0c3e60e0d34dae420ba3a0dfe4/stb-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"stb-populate"
+		],
+		"name" : "stb-populate"
+	}
+}

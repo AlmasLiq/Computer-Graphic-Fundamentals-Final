@@ -1,0 +1,78 @@
+^C:\DEV\FLAPPY-VK\BUILD\CMAKEFILES\6710A99F2DB81C46DC4E4B634D296DA0\FLAT.FRAG.SPV.RULE
+setlocal
+C:\VulkanSDK\1.3.296.0\Bin\glslc.exe C:/dev/flappy-vk/shaders/flat.frag -o C:/dev/flappy-vk/build/shaders/flat.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\DEV\FLAPPY-VK\BUILD\CMAKEFILES\6710A99F2DB81C46DC4E4B634D296DA0\FLAT.VERT.SPV.RULE
+setlocal
+C:\VulkanSDK\1.3.296.0\Bin\glslc.exe C:/dev/flappy-vk/shaders/flat.vert -o C:/dev/flappy-vk/build/shaders/flat.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\DEV\FLAPPY-VK\BUILD\CMAKEFILES\6710A99F2DB81C46DC4E4B634D296DA0\LIT.FRAG.SPV.RULE
+setlocal
+C:\VulkanSDK\1.3.296.0\Bin\glslc.exe C:/dev/flappy-vk/shaders/lit.frag -o C:/dev/flappy-vk/build/shaders/lit.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\DEV\FLAPPY-VK\BUILD\CMAKEFILES\6710A99F2DB81C46DC4E4B634D296DA0\LIT.VERT.SPV.RULE
+setlocal
+C:\VulkanSDK\1.3.296.0\Bin\glslc.exe C:/dev/flappy-vk/shaders/lit.vert -o C:/dev/flappy-vk/build/shaders/lit.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\DEV\FLAPPY-VK\BUILD\CMAKEFILES\6710A99F2DB81C46DC4E4B634D296DA0\TEXTURED.FRAG.SPV.RULE
+setlocal
+C:\VulkanSDK\1.3.296.0\Bin\glslc.exe C:/dev/flappy-vk/shaders/textured.frag -o C:/dev/flappy-vk/build/shaders/textured.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\DEV\FLAPPY-VK\BUILD\CMAKEFILES\6710A99F2DB81C46DC4E4B634D296DA0\TEXTURED.VERT.SPV.RULE
+setlocal
+C:\VulkanSDK\1.3.296.0\Bin\glslc.exe C:/dev/flappy-vk/shaders/textured.vert -o C:/dev/flappy-vk/build/shaders/textured.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\DEV\FLAPPY-VK\BUILD\CMAKEFILES\A3EB7ABA3E69472C95ECFF5684BD3E03\COMPILE_SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\DEV\FLAPPY-VK\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/dev/flappy-vk -BC:/dev/flappy-vk/build --check-stamp-file C:/dev/flappy-vk/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

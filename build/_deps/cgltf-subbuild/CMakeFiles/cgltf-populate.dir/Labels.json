@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/cgltf-populate"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/c405870ca4e2c3a67639fe96fd362534/cgltf-populate.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/e774051f8821c5b223745ce54231d630/cgltf-populate-complete.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-build.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-configure.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-download.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-install.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-patch.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-test.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"cgltf-populate"
+		],
+		"name" : "cgltf-populate"
+	}
+}

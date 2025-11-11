@@ -1,0 +1,10 @@
+^C:\DEV\FLAPPY-VK\BUILD\_DEPS\VMA-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/dev/flappy-vk/build/_deps/vma-subbuild -BC:/dev/flappy-vk/build/_deps/vma-subbuild --check-stamp-file C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,10 @@
+^C:\DEV\FLAPPY-VK\BUILD\_DEPS\VMA-SUBBUILD\CMAKEFILES\581572876A66E51D07698EBCD5E48542\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/dev/flappy-vk/build/_deps/vma-subbuild -BC:/dev/flappy-vk/build/_deps/vma-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/dev/flappy-vk/build/_deps/vma-subbuild/vma-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

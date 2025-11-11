@@ -1,0 +1,14 @@
+# Target labels
+ cgltf-populate
+# Source files and their labels
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/cgltf-populate
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/c405870ca4e2c3a67639fe96fd362534/cgltf-populate.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/e774051f8821c5b223745ce54231d630/cgltf-populate-complete.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-build.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-configure.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-download.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-install.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-mkdir.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-patch.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-test.rule
+C:/dev/flappy-vk/build/_deps/cgltf-subbuild/CMakeFiles/842c345acd7724b5ca15e5600598c8b2/cgltf-populate-update.rule

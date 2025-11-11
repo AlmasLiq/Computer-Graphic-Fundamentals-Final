@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\fe488c0c3e60e0d34dae420ba3a0dfe4\stb-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\fe488c0c3e60e0d34dae420ba3a0dfe4\stb-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\fe488c0c3e60e0d34dae420ba3a0dfe4\stb-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\fe488c0c3e60e0d34dae420ba3a0dfe4\stb-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\fe488c0c3e60e0d34dae420ba3a0dfe4\stb-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\fe488c0c3e60e0d34dae420ba3a0dfe4\stb-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\fe488c0c3e60e0d34dae420ba3a0dfe4\stb-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\fe488c0c3e60e0d34dae420ba3a0dfe4\stb-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\b915cf874c86560110ee3005cbd2a1ba\stb-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\611a754376a73b7130be7b1d1bb78c3b\stb-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\dev\flappy-vk\build\_deps\stb-subbuild\CMakeFiles\stb-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{40BC45C5-81EA-3F4F-9F50-E0B10431FE11}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

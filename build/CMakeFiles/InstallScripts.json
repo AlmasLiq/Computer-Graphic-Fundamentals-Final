@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/dev/flappy-vk/build/cmake_install.cmake",
+		"C:/dev/flappy-vk/build/_deps/glfw-build/cmake_install.cmake",
+		"C:/dev/flappy-vk/build/_deps/glfw-build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

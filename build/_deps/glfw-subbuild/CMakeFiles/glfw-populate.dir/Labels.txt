@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/68419725e9441d0a3cc004aed43d675b/glfw-populate.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/41a59eedeb047b6cde1784cb9f75a577/glfw-populate-complete.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/e7e43a7e94dddf660902e494f61f846a/glfw-populate-build.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/e7e43a7e94dddf660902e494f61f846a/glfw-populate-configure.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/e7e43a7e94dddf660902e494f61f846a/glfw-populate-download.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/e7e43a7e94dddf660902e494f61f846a/glfw-populate-install.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/e7e43a7e94dddf660902e494f61f846a/glfw-populate-mkdir.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/e7e43a7e94dddf660902e494f61f846a/glfw-populate-patch.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/e7e43a7e94dddf660902e494f61f846a/glfw-populate-test.rule
+C:/dev/flappy-vk/build/_deps/glfw-subbuild/CMakeFiles/e7e43a7e94dddf660902e494f61f846a/glfw-populate-update.rule

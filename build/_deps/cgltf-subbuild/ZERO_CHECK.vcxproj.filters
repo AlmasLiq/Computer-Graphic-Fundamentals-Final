@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\dev\flappy-vk\build\_deps\cgltf-subbuild\CMakeFiles\c405870ca4e2c3a67639fe96fd362534\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{062C15D8-B5FC-323D-9D64-137F777B18D6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

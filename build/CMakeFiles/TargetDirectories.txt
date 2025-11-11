@@ -1,0 +1,11 @@
+C:/dev/flappy-vk/build/CMakeFiles/flappy_vk.dir
+C:/dev/flappy-vk/build/CMakeFiles/compile_shaders.dir
+C:/dev/flappy-vk/build/CMakeFiles/INSTALL.dir
+C:/dev/flappy-vk/build/CMakeFiles/ALL_BUILD.dir
+C:/dev/flappy-vk/build/CMakeFiles/ZERO_CHECK.dir
+C:/dev/flappy-vk/build/_deps/glfw-build/CMakeFiles/uninstall.dir
+C:/dev/flappy-vk/build/_deps/glfw-build/CMakeFiles/INSTALL.dir
+C:/dev/flappy-vk/build/_deps/glfw-build/CMakeFiles/ALL_BUILD.dir
+C:/dev/flappy-vk/build/_deps/glfw-build/src/CMakeFiles/glfw.dir
+C:/dev/flappy-vk/build/_deps/glfw-build/src/CMakeFiles/update_mappings.dir
+C:/dev/flappy-vk/build/_deps/glfw-build/src/CMakeFiles/INSTALL.dir

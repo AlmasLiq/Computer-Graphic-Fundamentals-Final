@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/vma-populate"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/581572876a66e51d07698ebcd5e48542/vma-populate.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/56cd7cff630c061b42a2f715626194cb/vma-populate-complete.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/6bec7d8fcd0ea599075123c142a9625e/vma-populate-build.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/6bec7d8fcd0ea599075123c142a9625e/vma-populate-configure.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/6bec7d8fcd0ea599075123c142a9625e/vma-populate-download.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/6bec7d8fcd0ea599075123c142a9625e/vma-populate-install.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/6bec7d8fcd0ea599075123c142a9625e/vma-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/6bec7d8fcd0ea599075123c142a9625e/vma-populate-patch.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/6bec7d8fcd0ea599075123c142a9625e/vma-populate-test.rule"
+		},
+		{
+			"file" : "C:/dev/flappy-vk/build/_deps/vma-subbuild/CMakeFiles/6bec7d8fcd0ea599075123c142a9625e/vma-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vma-populate"
+		],
+		"name" : "vma-populate"
+	}
+}

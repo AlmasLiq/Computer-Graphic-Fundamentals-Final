@@ -1,0 +1,10 @@
+^C:\DEV\FLAPPY-VK\BUILD\_DEPS\GLFW-SUBBUILD\CMAKEFILES\68419725E9441D0A3CC004AED43D675B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/dev/flappy-vk/build/_deps/glfw-subbuild -BC:/dev/flappy-vk/build/_deps/glfw-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/dev/flappy-vk/build/_deps/glfw-subbuild/glfw-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
